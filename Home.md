@@ -8,3 +8,6 @@ Crear una etiqueta
 Enviar la etiqueta a un repositorio remoto
 
 > git push origin [tagname]
+
+
+https://git-scm.com/book/en/v2/Git-Basics-Tagging
